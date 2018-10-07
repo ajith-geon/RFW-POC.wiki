@@ -19,3 +19,5 @@ In our case it is;<br> _**robot -t "Test case C001: SID: Create a New Company fo
 More details on running specific set of TCs or Suites are available at;
 ([Robot Framework CLI Options](https://github.com/robotframework/robotframework/blob/master/doc/userguide/src/Appendices/CommandLineOptions.rst) &
 [CLI Commands Usage Sample](https://gist.github.com/GLMeece/c26aae72fb1f8aa5192065793aab3477))
+
+5. Test Rail Integration : For the results to get updated in the TestRail, user will have to provide the necessary details in the _**Framework_Properties.py**_ file in the _ConfigurationBase_ folder.
