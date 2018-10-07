@@ -1,0 +1,10 @@
+Welcome to the RFW-POC wiki!
+
+# Installation Instructions
+1. Install Python Latest Version (v3.7) to Target Machine.   Link>> [Download Python](https://www.python.org/downloads/)
+<br>**Note:** Upon Installing Python to target machine, tick the _"Add Python to PATH"_ checkbox.
+
+2. Download/Clone the code from repo.
+
+3. All the required python modules (including Robot Framework and Selenium Webdrivers)  are bundled inside the **Modules** folder. <br>The same can be deployed/installed to any target environment in a single click. [Internet NOT required]. <br>Double Click the _**"setup.bat"**_ file inside the /Modules folder. [This will install all the required modules into the target machine]
+<br><br>**Note:** Modules folder contain the standard distribution of the required modules _(like selenium,requests,json..)_ plus custom made distributions/package _(like webdriver-0.0.1)_. Reason for adopting this strategy is that this will enable code moderator to have a better control over the versions of package being deployed to the target machine and could do modifications in the package if necessary. This could avoid any possible issues of version mismatch. 
