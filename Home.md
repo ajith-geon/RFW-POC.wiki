@@ -11,6 +11,8 @@ Welcome to the RFW-POC wiki!
 <br>![Run Setup sample](https://github.com/ajith-geon/RFW-POC/blob/master/Wiki/Module%20Installation%20Sample.png?raw=true)
 <br><br>**Note:** Modules folder contain the standard distribution of the required modules _(like selenium,requests,json..)_ plus custom made distributions/package _(like webdriver-0.0.1)_. Reason for adopting this strategy is that this will enable code moderator to have a better control over the versions of package being deployed to the target machine and could do modifications in the package if necessary. This could avoid any possible issues of version mismatch. 
 
-4. Once the setup finishes installation, environment is all set. Now we could start executing Test Cases, either through the Command Line or through any IDE.
-<br> Open Command Line/cmd and navigate to the cloned repo root folder.
-
+4. Once the setup finishes installation, environment is all set. Now we could start executing Test Cases, either through the CLI or through any IDE.
+<br> Open Terminal/cmd and navigate to the Testscripts folder.
+Robot Command to run specific Test Case is: _robot -t testcase1 mytestsuite.txt_
+<br>
+In our case it is, robot -t "Test case C001: SID: Create a New Company for Automation" 1_PreConfiguration.txt
