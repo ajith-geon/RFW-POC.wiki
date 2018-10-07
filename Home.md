@@ -21,3 +21,4 @@ More details on running specific set of TCs or Suites are available at;
 [CLI Commands Usage Sample](https://gist.github.com/GLMeece/c26aae72fb1f8aa5192065793aab3477))
 
 5. Test Rail Integration : For the results to get updated in the TestRail, user will have to provide the necessary details in the _**Framework_Properties.py**_ file in the _ConfigurationBase_ folder.
+![TestRail Integration Sample](https://github.com/ajith-geon/RFW-POC/blob/master/Wiki/TestRail%20Integration%20Sample.png?raw=true)
