@@ -3,13 +3,14 @@ Welcome to the RFW-POC wiki!
 # Installation Instructions
 1. Install Python Latest Version (v3.7) to Target Machine.   Link>> [Download Python](https://www.python.org/downloads/)
 <br>**Note:** Upon Installing Python to target machine, tick the _"Add Python to PATH"_ checkbox.
-![Python Path Setting Sample](https://github.com/ajith-geon/RFW-POC/blob/master/Wiki/Adding%20to%20Path%20Sample.png?raw=true)
+<br>![Python Path Setting Sample](https://github.com/ajith-geon/RFW-POC/blob/master/Wiki/Adding%20to%20Path%20Sample.png?raw=true)
 
 2. Download/Clone the code from repo.
 
 3. All the required python modules (including Robot Framework and Selenium Webdrivers)  are bundled inside the **Modules** folder. <br>The same can be deployed/installed to any target environment in a single click. [Internet NOT required]. <br>Double Click the _**"setup.bat"**_ file inside the /Modules folder. [This will install all the required modules into the target machine]
-
+<br>![Run Setup sample](https://github.com/ajith-geon/RFW-POC/blob/master/Wiki/Module%20Installation%20Sample.png?raw=true)
 <br><br>**Note:** Modules folder contain the standard distribution of the required modules _(like selenium,requests,json..)_ plus custom made distributions/package _(like webdriver-0.0.1)_. Reason for adopting this strategy is that this will enable code moderator to have a better control over the versions of package being deployed to the target machine and could do modifications in the package if necessary. This could avoid any possible issues of version mismatch. 
 
 4. Once the setup finishes installation, environment is all set. Now we could start executing Test Cases, either through the Command Line or through any IDE.
+<br> Open Command Line/cmd and navigate to the cloned repo root folder.
 
