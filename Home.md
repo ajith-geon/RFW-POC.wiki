@@ -3,6 +3,7 @@ Welcome to the RFW-POC wiki!
 # Installation Instructions
 1. Install Python Latest Version (v3.7) to Target Machine.   Link>> [Download Python](https://www.python.org/downloads/)
 <br>**Note:** Upon Installing Python to target machine, tick the _"Add Python to PATH"_ checkbox.
+![Python Path Setting Sample](https://github.com/ajith-geon/RFW-POC/blob/master/Wiki/Adding%20to%20Path%20Sample.png?raw=true)
 
 2. Download/Clone the code from repo.
 
