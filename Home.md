@@ -33,5 +33,5 @@ Test Results will be updated to the TCs available in the Test Run. (If the Suite
 
 ## Setting Up Pycharm IDE for Robot Framework
 1. Download and install Pycharm Community Version from [Pycharm](https://www.jetbrains.com/pycharm/download/#section=windows) <br>
-2. Open Pycharm, Go To File>>Settings >>Plugins >> Browse Repositories >> and search for  "robot".
+2. Open Pycharm, Go To File>>Settings >>Plugins >> Browse Repositories >>and search for "robot".
 
