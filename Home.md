@@ -16,14 +16,16 @@ Welcome to the RFW-POC wiki!
 <br>Robot Command to run specific Test Case is:  "_robot -t testcase1 mytestsuite.txt_" <br>
 _**In our case it is;**_<br> _**robot -t "Test case C001: SID: Create a New Company for Automation" 1_PreConfiguration.txt**_
 <br>This will start the Test Execution.<br>
-Robot Command to run all suites is: "_robot Testscripts_" (This will run all the suites in the Testscripts folder)<br> 
+**Robot Command to run all suites is: "_robot Testscripts_"** (This will run all the suites in the Testscripts folder)<br> 
 More details on running specific set of TCs or Suites are available at;
 ([Robot Framework CLI Options](https://github.com/robotframework/robotframework/blob/master/doc/userguide/src/Appendices/CommandLineOptions.rst) &
 [CLI Commands Usage Sample](https://gist.github.com/GLMeece/c26aae72fb1f8aa5192065793aab3477))
 
 5. Test Rail Integration : For the results to get updated in the TestRail, user will have to provide the necessary details in the _**Framework_Properties.py**_ file in the _ConfigurationBase_ folder.
+Test Results will be updated to the TCs available in the Test Run. (If the Suite Contains other TCs, they will get executed but won't post back the result to Test Rail)
+
 ![TestRail Integration Sample](https://github.com/ajith-geon/RFW-POC/blob/master/Wiki/TestRail%20Integration%20Sample.png?raw=true)
 
-6. For Running any individual Test Case other than Company Creation, user will have to specify which company to be used. The details of the Environment (_like QA, DEV_) are also need to be provided in the _**Testdata_web.py**_ file in _TestData_ folder.
+6. For Running any individual Test Case other than Company Creation, user will have to specify which company to be used. The details of the Environment (_like QA, DEV_) are also need to be provided in the _**Testdata_web.py**_ file in _TestData_ folder (default data is already filled in ).
 <br>![TestData Sample](https://github.com/ajith-geon/RFW-POC/blob/master/Wiki/TestData%20Sample.png?raw=true)
 
