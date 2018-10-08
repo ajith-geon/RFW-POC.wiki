@@ -37,7 +37,7 @@ Test Results will be updated to the TCs available in the Test Run. (If the Suite
 ![Pycharm Tweak Sample](https://github.com/ajith-geon/RFW-POC/blob/master/Wiki/Pycharm%20Plugin%20Install%20Sample.png?raw=true) <br>
 Install the highlighted Plugins (Restart of Pycharm is required for every install) <br>
 ![Plugins List](https://github.com/ajith-geon/RFW-POC/blob/master/Wiki/Plugins%20List.png?raw=true) <br>
-3. Renaming the TestSuite from _.txt_ to _.robot_ will now render syntax highlighting. The installed plugins could allow user to run Test cases/ Suites through the readily available PLAY button. <br>
+3. Renaming the TestSuite from _.txt_ to _.robot_ will now render syntax highlighting. The installed plugins could allow user to run Test cases/ Suites through the readily available **PLAY** button. <br>
 ![Syntax Highlighting Sample](https://github.com/ajith-geon/RFW-POC/blob/master/Wiki/Pycharm%20Syntax%20Highlighting%20Sample.png?raw=true)
  
 
