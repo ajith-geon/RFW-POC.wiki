@@ -5,7 +5,7 @@ Welcome to the RFW-POC wiki!
 <br>**Note:** Upon Installing Python to target machine, tick the _"Add Python to PATH"_ checkbox.
 <br>![Python Path Setting Sample](https://github.com/ajith-geon/RFW-POC/blob/master/Wiki/Adding%20to%20Path%20Sample.png?raw=true)
 
-2. Download/Clone the code from repo. [RFW-POC](https://github.com/ajith-geon/RFW-POC)
+2. Download/Clone the code from repo- [RFW-POC](https://github.com/ajith-geon/RFW-POC)
 
 3. All the required python modules (including Robot Framework and Selenium Webdrivers)  are bundled inside the **Modules** folder. <br>The same can be deployed/installed to any target environment in a single click. [Internet NOT required]. <br>Double Click the _**"setup.bat"**_ file inside the /Modules folder. [This will install all the required modules into the target machine]
 <br>![Run Setup sample](https://github.com/ajith-geon/RFW-POC/blob/master/Wiki/Module%20Installation%20Sample3.png?raw=true)
@@ -23,4 +23,6 @@ More details on running specific set of TCs or Suites are available at;
 
 5. Test Rail Integration : For the results to get updated in the TestRail, user will have to provide the necessary details in the _**Framework_Properties.py**_ file in the _ConfigurationBase_ folder.
 ![TestRail Integration Sample](https://github.com/ajith-geon/RFW-POC/blob/master/Wiki/TestRail%20Integration%20Sample.png?raw=true)
+
+6. For Running any individual Test Case other than Company Creation, user will have to specify which company to be used. The details of the Environment (_like QA, DEV_) are also need to be provided in the _**Testdata_web.py**_ file in _TestData_ folder.
 
