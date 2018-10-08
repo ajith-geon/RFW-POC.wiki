@@ -25,4 +25,5 @@ More details on running specific set of TCs or Suites are available at;
 ![TestRail Integration Sample](https://github.com/ajith-geon/RFW-POC/blob/master/Wiki/TestRail%20Integration%20Sample.png?raw=true)
 
 6. For Running any individual Test Case other than Company Creation, user will have to specify which company to be used. The details of the Environment (_like QA, DEV_) are also need to be provided in the _**Testdata_web.py**_ file in _TestData_ folder.
+<br>![TestData Sample](https://github.com/ajith-geon/RFW-POC/blob/master/Wiki/TestData%20Sample.png?raw=true)
 
