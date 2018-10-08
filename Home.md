@@ -30,3 +30,8 @@ Test Results will be updated to the TCs available in the Test Run. (If the Suite
 **6.** For Running any individual Test Case other than Company Creation, user will have to specify which company to be used. The details of the Environment (_like QA, DEV_) are also need to be provided in the _**Testdata_web.py**_ file in _TestData_ folder (default data is already filled in ).
 <br>![TestData Sample](https://github.com/ajith-geon/RFW-POC/blob/master/Wiki/TestData%20Sample.png?raw=true)
 
+
+## Setting Up Pycharm IDE for Robot Framework
+1. Download and install Pycharm Community Version from [Pycharm](https://www.jetbrains.com/pycharm/download/#section=windows) <br>
+2. Open Pycharm, Go To File>>Settings >>Plugins >> Browse Repositories >> and search for  "robot".
+
