@@ -12,9 +12,9 @@ Welcome to the RFW-POC wiki!
 <br><br>**Note:** Modules folder contain the standard distribution of the required modules _(like selenium,requests,json..)_ plus custom made distributions/package _(like webdriver-0.0.1)_. Reason for adopting this strategy is that this will enable code moderator to have a better control over the versions of package being deployed to the target machine and could do modifications in the package if necessary. This could avoid any possible issues of version mismatch. 
 
 4. Once the setup finishes installation, environment is all set. Now we could start executing Test Cases, either through the CLI or through any IDE. (Pycharm-Community Version is the one we used)
-<br> Open Terminal/cmd and navigate to the Testscripts folder.
+<br> Open Terminal/cmd and navigate to the Testscripts folder. (In the Cloned Repo /Testscripts)
 <br>Robot Command to run specific Test Case is:  "_robot -t testcase1 mytestsuite.txt_" <br>
-In our case it is;<br> _**robot -t "Test case C001: SID: Create a New Company for Automation" 1_PreConfiguration.txt**_
+_**In our case it is;**_<br> _**robot -t "Test case C001: SID: Create a New Company for Automation" 1_PreConfiguration.txt**_
 <br>This will start the Test Execution.<br>
 Robot Command to run all suites is: "_robot Testscripts_" (This will run the suites in order starting from _1_PreConfigutation_..)<br> 
 More details on running specific set of TCs or Suites are available at;
