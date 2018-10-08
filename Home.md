@@ -16,7 +16,7 @@ Welcome to the RFW-POC wiki!
 <br>Robot Command to run specific Test Case is:  "_robot -t testcase1 mytestsuite.txt_" <br>
 _**In our case it is;**_<br> _**robot -t "Test case C001: SID: Create a New Company for Automation" 1_PreConfiguration.txt**_
 <br>This will start the Test Execution.<br>
-Robot Command to run all suites is: "_robot Testscripts_" (This will run the suites in order starting from _1_PreConfigutation_..)<br> 
+Robot Command to run all suites is: "_robot Testscripts_" (This will run all the suites in the Testscripts folder)<br> 
 More details on running specific set of TCs or Suites are available at;
 ([Robot Framework CLI Options](https://github.com/robotframework/robotframework/blob/master/doc/userguide/src/Appendices/CommandLineOptions.rst) &
 [CLI Commands Usage Sample](https://gist.github.com/GLMeece/c26aae72fb1f8aa5192065793aab3477))
