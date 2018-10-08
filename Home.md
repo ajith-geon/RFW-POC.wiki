@@ -5,7 +5,7 @@ Welcome to the RFW-POC wiki!
 <br>**Note:** Upon Installing Python to target machine, tick the _"Add Python to PATH"_ checkbox.
 <br>![Python Path Setting Sample](https://github.com/ajith-geon/RFW-POC/blob/master/Wiki/Adding%20to%20Path%20Sample.png?raw=true)
 
-2. Download/Clone the code from repo.
+2. Download/Clone the code from repo. [RFW-POC](https://github.com/ajith-geon/RFW-POC)
 
 3. All the required python modules (including Robot Framework and Selenium Webdrivers)  are bundled inside the **Modules** folder. <br>The same can be deployed/installed to any target environment in a single click. [Internet NOT required]. <br>Double Click the _**"setup.bat"**_ file inside the /Modules folder. [This will install all the required modules into the target machine]
 <br>![Run Setup sample](https://github.com/ajith-geon/RFW-POC/blob/master/Wiki/Module%20Installation%20Sample3.png?raw=true)
@@ -16,9 +16,11 @@ Welcome to the RFW-POC wiki!
 <br>Robot Command to run specific Test Case is:  "_robot -t testcase1 mytestsuite.txt_" <br>
 In our case it is;<br> _**robot -t "Test case C001: SID: Create a New Company for Automation" 1_PreConfiguration.txt**_
 <br>This will start the Test Execution.<br>
+Robot Command to run all suites is: "_robot Testscripts_" (This will run the suites in order starting from _1_PreConfigutation_..)<br> 
 More details on running specific set of TCs or Suites are available at;
 ([Robot Framework CLI Options](https://github.com/robotframework/robotframework/blob/master/doc/userguide/src/Appendices/CommandLineOptions.rst) &
 [CLI Commands Usage Sample](https://gist.github.com/GLMeece/c26aae72fb1f8aa5192065793aab3477))
 
 5. Test Rail Integration : For the results to get updated in the TestRail, user will have to provide the necessary details in the _**Framework_Properties.py**_ file in the _ConfigurationBase_ folder.
 ![TestRail Integration Sample](https://github.com/ajith-geon/RFW-POC/blob/master/Wiki/TestRail%20Integration%20Sample.png?raw=true)
+
